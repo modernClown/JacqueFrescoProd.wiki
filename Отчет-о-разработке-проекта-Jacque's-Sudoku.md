@@ -2,7 +2,8 @@
 2. ### [Канбан-доска](https://github.com/modernClown/JacqueFrescoProd/projects/1)
 3. ### [Оценка трудозатрат](https://github.com/modernClown/JacqueFrescoProd/wiki/Оценка-трудозатрат)
 4. ### dependencies
-[]()
+<img src = https://github.com/modernClown/JacqueFrescoProd/blob/main/image/dependencies%201.jpg>
+<img src = https://github.com/modernClown/JacqueFrescoProd/blob/main/image/dependencies%202.jpg>
 
 5. ### main flow
 #### Лабораторная №4
